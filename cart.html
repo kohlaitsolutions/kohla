@@ -3,17 +3,17 @@
 
 <head>
     <meta charset="utf-8">
-    <title>MultiShop - Online Shop Website Template</title>
+    <title>Shortlist & Comparisons | HelaSmart</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="Free HTML Templates" name="keywords">
-    <meta content="Free HTML Templates" name="description">
+    <meta content="helasmart shortlist, saved agencies, agency comparison" name="keywords">
+    <meta content="Review and compare the agencies you’ve shortlisted on HelaSmart before kicking off discovery sessions." name="description">
 
     <!-- Favicon -->
     <link href="img/favicon.ico" rel="icon">
 
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">  
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
@@ -24,406 +24,351 @@
 
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/style.css" rel="stylesheet">
+    <link href="css/helasmart.css" rel="stylesheet">
 </head>
 
 <body>
-    <!-- Topbar Start -->
-    <div class="container-fluid">
-        <div class="row bg-secondary py-1 px-xl-5">
-            <div class="col-lg-6 d-none d-lg-block">
-                <div class="d-inline-flex align-items-center h-100">
-                    <a class="text-body mr-3" href="">About</a>
-                    <a class="text-body mr-3" href="">Contact</a>
-                    <a class="text-body mr-3" href="">Help</a>
-                    <a class="text-body mr-3" href="">FAQs</a>
-                </div>
+    <!-- Topbar -->
+    <div class="container-fluid bg-dark text-light py-2 px-xl-5 topbar">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-left">
+                <span class="small text-light mr-3"><i class="fa fa-phone-alt text-accent mr-2"></i>Partner desk: +254 700 123 456</span>
+                <span class="small text-light"><i class="fa fa-envelope text-accent mr-2"></i>success@helasmart.africa</span>
             </div>
-            <div class="col-lg-6 text-center text-lg-right">
-                <div class="d-inline-flex align-items-center">
-                    <div class="btn-group">
-                        <button type="button" class="btn btn-sm btn-light dropdown-toggle" data-toggle="dropdown">My Account</button>
-                        <div class="dropdown-menu dropdown-menu-right">
-                            <button class="dropdown-item" type="button">Sign in</button>
-                            <button class="dropdown-item" type="button">Sign up</button>
-                        </div>
-                    </div>
-                    <div class="btn-group mx-2">
-                        <button type="button" class="btn btn-sm btn-light dropdown-toggle" data-toggle="dropdown">USD</button>
-                        <div class="dropdown-menu dropdown-menu-right">
-                            <button class="dropdown-item" type="button">EUR</button>
-                            <button class="dropdown-item" type="button">GBP</button>
-                            <button class="dropdown-item" type="button">CAD</button>
-                        </div>
-                    </div>
-                    <div class="btn-group">
-                        <button type="button" class="btn btn-sm btn-light dropdown-toggle" data-toggle="dropdown">EN</button>
-                        <div class="dropdown-menu dropdown-menu-right">
-                            <button class="dropdown-item" type="button">FR</button>
-                            <button class="dropdown-item" type="button">AR</button>
-                            <button class="dropdown-item" type="button">RU</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="d-inline-flex align-items-center d-block d-lg-none">
-                    <a href="" class="btn px-0 ml-2">
-                        <i class="fas fa-heart text-dark"></i>
-                        <span class="badge text-dark border border-dark rounded-circle" style="padding-bottom: 2px;">0</span>
-                    </a>
-                    <a href="" class="btn px-0 ml-2">
-                        <i class="fas fa-shopping-cart text-dark"></i>
-                        <span class="badge text-dark border border-dark rounded-circle" style="padding-bottom: 2px;">0</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-        <div class="row align-items-center bg-light py-3 px-xl-5 d-none d-lg-flex">
-            <div class="col-lg-4">
-                <a href="" class="text-decoration-none">
-                    <span class="h1 text-uppercase text-primary bg-dark px-2">Multi</span>
-                    <span class="h1 text-uppercase text-dark bg-primary px-2 ml-n1">Shop</span>
-                </a>
-            </div>
-            <div class="col-lg-4 col-6 text-left">
-                <form action="">
-                    <div class="input-group">
-                        <input type="text" class="form-control" placeholder="Search for products">
-                        <div class="input-group-append">
-                            <span class="input-group-text bg-transparent text-primary">
-                                <i class="fa fa-search"></i>
-                            </span>
-                        </div>
-                    </div>
-                </form>
-            </div>
-            <div class="col-lg-4 col-6 text-right">
-                <p class="m-0">Customer Service</p>
-                <h5 class="m-0">+012 345 6789</h5>
+            <div class="col-md-6 text-center text-md-right">
+                <a class="topbar-link" href="shop.html">Find more gigs</a>
+                <a class="topbar-link" href="detail.html">Browse agencies</a>
+                <a class="topbar-link" href="contact.html">Support</a>
             </div>
         </div>
     </div>
-    <!-- Topbar End -->
 
-
-    <!-- Navbar Start -->
-    <div class="container-fluid bg-dark mb-30">
-        <div class="row px-xl-5">
-            <div class="col-lg-3 d-none d-lg-block">
-                <a class="btn d-flex align-items-center justify-content-between bg-primary w-100" data-toggle="collapse" href="#navbar-vertical" style="height: 65px; padding: 0 30px;">
-                    <h6 class="text-dark m-0"><i class="fa fa-bars mr-2"></i>Categories</h6>
-                    <i class="fa fa-angle-down text-dark"></i>
+    <!-- Header Row -->
+    <div class="container-fluid py-3 px-xl-5 brand-row">
+        <div class="row align-items-center">
+            <div class="col-lg-4">
+                <a href="index.html" class="brand d-inline-flex align-items-center text-decoration-none">
+                    <span class="brand-mark">Hela</span>
+                    <span class="brand-name">Smart</span>
+                    <span class="brand-tag ml-3 d-none d-md-inline">Agency Network</span>
                 </a>
-                <nav class="collapse position-absolute navbar navbar-vertical navbar-light align-items-start p-0 bg-light" id="navbar-vertical" style="width: calc(100% - 30px); z-index: 999;">
-                    <div class="navbar-nav w-100">
-                        <div class="nav-item dropdown dropright">
-                            <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Dresses <i class="fa fa-angle-right float-right mt-1"></i></a>
-                            <div class="dropdown-menu position-absolute rounded-0 border-0 m-0">
-                                <a href="" class="dropdown-item">Men's Dresses</a>
-                                <a href="" class="dropdown-item">Women's Dresses</a>
-                                <a href="" class="dropdown-item">Baby's Dresses</a>
-                            </div>
-                        </div>
-                        <a href="" class="nav-item nav-link">Shirts</a>
-                        <a href="" class="nav-item nav-link">Jeans</a>
-                        <a href="" class="nav-item nav-link">Swimwear</a>
-                        <a href="" class="nav-item nav-link">Sleepwear</a>
-                        <a href="" class="nav-item nav-link">Sportswear</a>
-                        <a href="" class="nav-item nav-link">Jumpsuits</a>
-                        <a href="" class="nav-item nav-link">Blazers</a>
-                        <a href="" class="nav-item nav-link">Jackets</a>
-                        <a href="" class="nav-item nav-link">Shoes</a>
-                    </div>
-                </nav>
             </div>
-            <div class="col-lg-9">
-                <nav class="navbar navbar-expand-lg bg-dark navbar-dark py-3 py-lg-0 px-0">
-                    <a href="" class="text-decoration-none d-block d-lg-none">
-                        <span class="h1 text-uppercase text-dark bg-light px-2">Multi</span>
-                        <span class="h1 text-uppercase text-light bg-primary px-2 ml-n1">Shop</span>
-                    </a>
-                    <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+            <div class="col-lg-4 col-7 mt-3 mt-lg-0">
+                <form class="search-form">
+                    <div class="input-group">
+                        <div class="input-group-prepend">
+                            <span class="input-group-text bg-transparent border-right-0"><i class="fa fa-search text-primary"></i></span>
+                        </div>
+                        <input type="text" class="form-control border-left-0" placeholder="Search saved agencies or notes">
+                    </div>
+                </form>
+            </div>
+            <div class="col-lg-4 col-5 mt-3 mt-lg-0 text-right">
+                <a href="#" class="btn btn-light btn-sm mr-2">Sign In</a>
+                <a href="#" class="btn btn-primary btn-sm">Post a Project</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <div class="container-fluid bg-white border-bottom sticky-top nav-wrapper">
+        <div class="row px-xl-5">
+            <div class="col">
+                <nav class="navbar navbar-expand-lg navbar-light py-3 px-0">
+                    <a href="index.html" class="navbar-brand font-weight-bold d-lg-none">HelaSmart</a>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse">
                         <span class="navbar-toggler-icon"></span>
                     </button>
                     <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
-                        <div class="navbar-nav mr-auto py-0">
+                        <div class="navbar-nav mr-auto">
                             <a href="index.html" class="nav-item nav-link">Home</a>
-                            <a href="shop.html" class="nav-item nav-link">Shop</a>
-                            <a href="detail.html" class="nav-item nav-link">Shop Detail</a>
-                            <div class="nav-item dropdown">
-                                <a href="#" class="nav-link dropdown-toggle active" data-toggle="dropdown">Pages <i class="fa fa-angle-down mt-1"></i></a>
-                                <div class="dropdown-menu bg-primary rounded-0 border-0 m-0">
-                                    <a href="cart.html" class="dropdown-item active">Shopping Cart</a>
-                                    <a href="checkout.html" class="dropdown-item">Checkout</a>
-                                </div>
-                            </div>
-                            <a href="contact.html" class="nav-item nav-link">Contact</a>
+                            <a href="shop.html" class="nav-item nav-link active">Explore Gigs</a>
+                            <a href="detail.html" class="nav-item nav-link">Agency Profiles</a>
+                            <a href="#" class="nav-item nav-link">Pricing</a>
+                            <a href="contact.html" class="nav-item nav-link">Support</a>
                         </div>
-                        <div class="navbar-nav ml-auto py-0 d-none d-lg-block">
-                            <a href="" class="btn px-0">
-                                <i class="fas fa-heart text-primary"></i>
-                                <span class="badge text-secondary border border-secondary rounded-circle" style="padding-bottom: 2px;">0</span>
-                            </a>
-                            <a href="" class="btn px-0 ml-3">
-                                <i class="fas fa-shopping-cart text-primary"></i>
-                                <span class="badge text-secondary border border-secondary rounded-circle" style="padding-bottom: 2px;">0</span>
-                            </a>
+                        <div class="navbar-nav ml-auto align-items-lg-center">
+                            <a href="#" class="nav-item nav-link px-3 btn btn-outline-primary btn-sm">Share shortlist</a>
                         </div>
                     </div>
                 </nav>
             </div>
         </div>
     </div>
-    <!-- Navbar End -->
 
-
-    <!-- Breadcrumb Start -->
-    <div class="container-fluid">
-        <div class="row px-xl-5">
-            <div class="col-12">
-                <nav class="breadcrumb bg-light mb-30">
-                    <a class="breadcrumb-item text-dark" href="#">Home</a>
-                    <a class="breadcrumb-item text-dark" href="#">Shop</a>
-                    <span class="breadcrumb-item active">Shopping Cart</span>
-                </nav>
-            </div>
-        </div>
-    </div>
-    <!-- Breadcrumb End -->
-
-
-    <!-- Cart Start -->
-    <div class="container-fluid">
-        <div class="row px-xl-5">
-            <div class="col-lg-8 table-responsive mb-5">
-                <table class="table table-light table-borderless table-hover text-center mb-0">
-                    <thead class="thead-dark">
-                        <tr>
-                            <th>Products</th>
-                            <th>Price</th>
-                            <th>Quantity</th>
-                            <th>Total</th>
-                            <th>Remove</th>
-                        </tr>
-                    </thead>
-                    <tbody class="align-middle">
-                        <tr>
-                            <td class="align-middle"><img src="img/product-1.jpg" alt="" style="width: 50px;"> Product Name</td>
-                            <td class="align-middle">$150</td>
-                            <td class="align-middle">
-                                <div class="input-group quantity mx-auto" style="width: 100px;">
-                                    <div class="input-group-btn">
-                                        <button class="btn btn-sm btn-primary btn-minus" >
-                                        <i class="fa fa-minus"></i>
-                                        </button>
-                                    </div>
-                                    <input type="text" class="form-control form-control-sm bg-secondary border-0 text-center" value="1">
-                                    <div class="input-group-btn">
-                                        <button class="btn btn-sm btn-primary btn-plus">
-                                            <i class="fa fa-plus"></i>
-                                        </button>
-                                    </div>
-                                </div>
-                            </td>
-                            <td class="align-middle">$150</td>
-                            <td class="align-middle"><button class="btn btn-sm btn-danger"><i class="fa fa-times"></i></button></td>
-                        </tr>
-                        <tr>
-                            <td class="align-middle"><img src="img/product-2.jpg" alt="" style="width: 50px;"> Product Name</td>
-                            <td class="align-middle">$150</td>
-                            <td class="align-middle">
-                                <div class="input-group quantity mx-auto" style="width: 100px;">
-                                    <div class="input-group-btn">
-                                        <button class="btn btn-sm btn-primary btn-minus" >
-                                        <i class="fa fa-minus"></i>
-                                        </button>
-                                    </div>
-                                    <input type="text" class="form-control form-control-sm bg-secondary border-0 text-center" value="1">
-                                    <div class="input-group-btn">
-                                        <button class="btn btn-sm btn-primary btn-plus">
-                                            <i class="fa fa-plus"></i>
-                                        </button>
-                                    </div>
-                                </div>
-                            </td>
-                            <td class="align-middle">$150</td>
-                            <td class="align-middle"><button class="btn btn-sm btn-danger"><i class="fa fa-times"></i></button></td>
-                        </tr>
-                        <tr>
-                            <td class="align-middle"><img src="img/product-3.jpg" alt="" style="width: 50px;"> Product Name</td>
-                            <td class="align-middle">$150</td>
-                            <td class="align-middle">
-                                <div class="input-group quantity mx-auto" style="width: 100px;">
-                                    <div class="input-group-btn">
-                                        <button class="btn btn-sm btn-primary btn-minus" >
-                                        <i class="fa fa-minus"></i>
-                                        </button>
-                                    </div>
-                                    <input type="text" class="form-control form-control-sm bg-secondary border-0 text-center" value="1">
-                                    <div class="input-group-btn">
-                                        <button class="btn btn-sm btn-primary btn-plus">
-                                            <i class="fa fa-plus"></i>
-                                        </button>
-                                    </div>
-                                </div>
-                            </td>
-                            <td class="align-middle">$150</td>
-                            <td class="align-middle"><button class="btn btn-sm btn-danger"><i class="fa fa-times"></i></button></td>
-                        </tr>
-                        <tr>
-                            <td class="align-middle"><img src="img/product-4.jpg" alt="" style="width: 50px;"> Product Name</td>
-                            <td class="align-middle">$150</td>
-                            <td class="align-middle">
-                                <div class="input-group quantity mx-auto" style="width: 100px;">
-                                    <div class="input-group-btn">
-                                        <button class="btn btn-sm btn-primary btn-minus" >
-                                        <i class="fa fa-minus"></i>
-                                        </button>
-                                    </div>
-                                    <input type="text" class="form-control form-control-sm bg-secondary border-0 text-center" value="1">
-                                    <div class="input-group-btn">
-                                        <button class="btn btn-sm btn-primary btn-plus">
-                                            <i class="fa fa-plus"></i>
-                                        </button>
-                                    </div>
-                                </div>
-                            </td>
-                            <td class="align-middle">$150</td>
-                            <td class="align-middle"><button class="btn btn-sm btn-danger"><i class="fa fa-times"></i></button></td>
-                        </tr>
-                        <tr>
-                            <td class="align-middle"><img src="img/product-5.jpg" alt="" style="width: 50px;"> Product Name</td>
-                            <td class="align-middle">$150</td>
-                            <td class="align-middle">
-                                <div class="input-group quantity mx-auto" style="width: 100px;">
-                                    <div class="input-group-btn">
-                                        <button class="btn btn-sm btn-primary btn-minus" >
-                                        <i class="fa fa-minus"></i>
-                                        </button>
-                                    </div>
-                                    <input type="text" class="form-control form-control-sm bg-secondary border-0 text-center" value="1">
-                                    <div class="input-group-btn">
-                                        <button class="btn btn-sm btn-primary btn-plus">
-                                            <i class="fa fa-plus"></i>
-                                        </button>
-                                    </div>
-                                </div>
-                            </td>
-                            <td class="align-middle">$150</td>
-                            <td class="align-middle"><button class="btn btn-sm btn-danger"><i class="fa fa-times"></i></button></td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-            <div class="col-lg-4">
-                <form class="mb-30" action="">
-                    <div class="input-group">
-                        <input type="text" class="form-control border-0 p-4" placeholder="Coupon Code">
-                        <div class="input-group-append">
-                            <button class="btn btn-primary">Apply Coupon</button>
-                        </div>
-                    </div>
-                </form>
-                <h5 class="section-title position-relative text-uppercase mb-3"><span class="bg-secondary pr-3">Cart Summary</span></h5>
-                <div class="bg-light p-30 mb-5">
-                    <div class="border-bottom pb-2">
-                        <div class="d-flex justify-content-between mb-3">
-                            <h6>Subtotal</h6>
-                            <h6>$150</h6>
-                        </div>
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-medium">Shipping</h6>
-                            <h6 class="font-weight-medium">$10</h6>
-                        </div>
-                    </div>
-                    <div class="pt-2">
-                        <div class="d-flex justify-content-between mt-2">
-                            <h5>Total</h5>
-                            <h5>$160</h5>
-                        </div>
-                        <button class="btn btn-block btn-primary font-weight-bold my-3 py-3">Proceed To Checkout</button>
-                    </div>
+    <!-- Page Hero -->
+    <section class="page-hero py-5">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb helasmart-breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="shop.html">Marketplace</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Shortlist</li>
+                </ol>
+            </nav>
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="mb-3">Shortlist & comparisons.</h1>
+                    <p class="lead text-muted mb-0">Confirm who advances to discovery. Compare budgets, match scores, and schedule interviews—all from one workspace.</p>
+                </div>
+                <div class="col-lg-4 text-lg-right mt-4 mt-lg-0">
+                    <a href="#" class="btn btn-primary btn-lg mb-3">Request proposals</a>
+                    <div class="text-muted small">You have <strong>3</strong> agencies and <strong>1</strong> gig saved.</div>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- Cart End -->
+    </section>
 
-
-    <!-- Footer Start -->
-    <div class="container-fluid bg-dark text-secondary mt-5 pt-5">
-        <div class="row px-xl-5 pt-5">
-            <div class="col-lg-4 col-md-12 mb-5 pr-3 pr-xl-5">
-                <h5 class="text-secondary text-uppercase mb-4">Get In Touch</h5>
-                <p class="mb-4">No dolore ipsum accusam no lorem. Invidunt sed clita kasd clita et et dolor sed dolor. Rebum tempor no vero est magna amet no</p>
-                <p class="mb-2"><i class="fa fa-map-marker-alt text-primary mr-3"></i>123 Street, New York, USA</p>
-                <p class="mb-2"><i class="fa fa-envelope text-primary mr-3"></i>info@example.com</p>
-                <p class="mb-0"><i class="fa fa-phone-alt text-primary mr-3"></i>+012 345 67890</p>
-            </div>
-            <div class="col-lg-8 col-md-12">
-                <div class="row">
-                    <div class="col-md-4 mb-5">
-                        <h5 class="text-secondary text-uppercase mb-4">Quick Shop</h5>
-                        <div class="d-flex flex-column justify-content-start">
-                            <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Home</a>
-                            <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Our Shop</a>
-                            <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Shop Detail</a>
-                            <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Shopping Cart</a>
-                            <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Checkout</a>
-                            <a class="text-secondary" href="#"><i class="fa fa-angle-right mr-2"></i>Contact Us</a>
-                        </div>
-                    </div>
-                    <div class="col-md-4 mb-5">
-                        <h5 class="text-secondary text-uppercase mb-4">My Account</h5>
-                        <div class="d-flex flex-column justify-content-start">
-                            <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Home</a>
-                            <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Our Shop</a>
-                            <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Shop Detail</a>
-                            <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Shopping Cart</a>
-                            <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Checkout</a>
-                            <a class="text-secondary" href="#"><i class="fa fa-angle-right mr-2"></i>Contact Us</a>
-                        </div>
-                    </div>
-                    <div class="col-md-4 mb-5">
-                        <h5 class="text-secondary text-uppercase mb-4">Newsletter</h5>
-                        <p>Duo stet tempor ipsum sit amet magna ipsum tempor est</p>
-                        <form action="">
-                            <div class="input-group">
-                                <input type="text" class="form-control" placeholder="Your Email Address">
-                                <div class="input-group-append">
-                                    <button class="btn btn-primary">Sign Up</button>
+    <!-- Shortlist Content -->
+    <section class="section-space">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mb-5 mb-lg-0">
+                    <div class="gig-card">
+                        <div class="d-flex justify-content-between align-items-start gig-header">
+                            <div class="d-flex align-items-start">
+                                <input type="checkbox" class="mr-3 mt-1" checked>
+                                <div>
+                                    <h5 class="mb-1">PixelForge Collective</h5>
+                                    <p class="text-muted mb-0">Design & Growth Studio • Nairobi • Verified Level 2</p>
                                 </div>
                             </div>
-                        </form>
-                        <h6 class="text-secondary text-uppercase mt-4 mb-3">Follow Us</h6>
-                        <div class="d-flex">
-                            <a class="btn btn-primary btn-square mr-2" href="#"><i class="fab fa-twitter"></i></a>
-                            <a class="btn btn-primary btn-square mr-2" href="#"><i class="fab fa-facebook-f"></i></a>
-                            <a class="btn btn-primary btn-square mr-2" href="#"><i class="fab fa-linkedin-in"></i></a>
-                            <a class="btn btn-primary btn-square" href="#"><i class="fab fa-instagram"></i></a>
+                            <span class="status-pill status-open">Matched</span>
                         </div>
+                        <p class="gig-summary">Specialists in product design and experimentation for fintech and subscription businesses. Recommended for your “Digital onboarding overhaul” brief.</p>
+                        <div class="d-flex flex-wrap align-items-center justify-content-between">
+                            <div class="gig-tags">
+                                <span class="badge-soft">Design Systems</span>
+                                <span class="badge-soft">Growth Funnels</span>
+                                <span class="badge-soft">Research</span>
+                            </div>
+                            <div class="gig-meta">
+                                <div class="rate-label">USD 38K • 6 weeks</div>
+                                <small class="text-muted">Availability: <strong>Starts in 1 week</strong></small>
+                            </div>
+                        </div>
+                        <div class="gig-actions d-flex justify-content-end mt-3">
+                            <a href="detail.html" class="btn btn-outline-primary btn-sm mr-3">View profile</a>
+                            <a href="#" class="btn btn-primary btn-sm">Schedule interview</a>
+                        </div>
+                    </div>
+
+                    <div class="gig-card">
+                        <div class="d-flex justify-content-between align-items-start gig-header">
+                            <div class="d-flex align-items-start">
+                                <input type="checkbox" class="mr-3 mt-1">
+                                <div>
+                                    <h5 class="mb-1">Northwind Studio</h5>
+                                    <p class="text-muted mb-0">Product Engineering • Lagos • Verified Level 1</p>
+                                </div>
+                            </div>
+                            <span class="status-pill status-review">Discovery</span>
+                        </div>
+                        <p class="gig-summary">Recommended for backend/API overhaul and onboarding automation. Strong references in credit and lending platforms.</p>
+                        <div class="d-flex flex-wrap align-items-center justify-content-between">
+                            <div class="gig-tags">
+                                <span class="badge-soft">Node.js</span>
+                                <span class="badge-soft">DevOps</span>
+                                <span class="badge-soft">Compliance</span>
+                            </div>
+                            <div class="gig-meta">
+                                <div class="rate-label">USD 18K / month • Squad</div>
+                                <small class="text-muted">Availability: <strong>2 weeks</strong></small>
+                            </div>
+                        </div>
+                        <div class="gig-actions d-flex justify-content-end mt-3">
+                            <a href="detail.html" class="btn btn-outline-primary btn-sm mr-3">View profile</a>
+                            <a href="#" class="btn btn-primary btn-sm">Send RFP</a>
+                        </div>
+                    </div>
+
+                    <div class="gig-card">
+                        <div class="d-flex justify-content-between align-items-start gig-header">
+                            <div class="d-flex align-items-start">
+                                <input type="checkbox" class="mr-3 mt-1" checked>
+                                <div>
+                                    <h5 class="mb-1">Delta Labs</h5>
+                                    <p class="text-muted mb-0">Data & AI • Accra • Verified Level 1</p>
+                                </div>
+                            </div>
+                            <span class="status-pill status-open">Matched</span>
+                        </div>
+                        <p class="gig-summary">Data science and BI partner for revenue analytics and churn prediction. Runs data warehouses and ML workflows end-to-end.</p>
+                        <div class="d-flex flex-wrap align-items-center justify-content-between">
+                            <div class="gig-tags">
+                                <span class="badge-soft">Analytics</span>
+                                <span class="badge-soft">ML Ops</span>
+                                <span class="badge-soft">Dashboards</span>
+                            </div>
+                            <div class="gig-meta">
+                                <div class="rate-label">USD 28K • 8 weeks</div>
+                                <small class="text-muted">Availability: <strong>Immediate</strong></small>
+                            </div>
+                        </div>
+                        <div class="gig-actions d-flex justify-content-end mt-3">
+                            <a href="detail.html" class="btn btn-outline-primary btn-sm mr-3">View profile</a>
+                            <a href="#" class="btn btn-primary btn-sm">Share with team</a>
+                        </div>
+                    </div>
+
+                    <div class="gig-card">
+                        <div class="d-flex justify-content-between align-items-start gig-header">
+                            <div class="d-flex align-items-start">
+                                <input type="checkbox" class="mr-3 mt-1">
+                                <div>
+                                    <h5 class="mb-1">Gig: CX squad for wallet support</h5>
+                                    <p class="text-muted mb-0">Saved brief • Customer experience & operations</p>
+                                </div>
+                            </div>
+                            <span class="status-pill status-drafting">Draft</span>
+                        </div>
+                        <p class="gig-summary">Build a multilingual CX pod across Kenya and Rwanda. Includes training playbooks, QA, and performance dashboards.</p>
+                        <div class="d-flex flex-wrap align-items-center justify-content-between">
+                            <div class="gig-tags">
+                                <span class="badge-soft">CX Ops</span>
+                                <span class="badge-soft">Training</span>
+                                <span class="badge-soft">Field Support</span>
+                            </div>
+                            <div class="gig-meta">
+                                <div class="rate-label">Budget: USD 120K / year</div>
+                                <small class="text-muted">Status: <strong>Ready to publish</strong></small>
+                            </div>
+                        </div>
+                        <div class="gig-actions d-flex justify-content-end mt-3">
+                            <a href="#" class="btn btn-outline-primary btn-sm mr-3">Edit brief</a>
+                            <a href="#" class="btn btn-primary btn-sm">Publish to marketplace</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="support-card mb-4">
+                        <h5 class="mb-3">Next recommended step</h5>
+                        <p class="text-muted">Invite your top two agencies to a discovery interview and share the latest metrics pack.</p>
+                        <ul class="support-meta list-unstyled">
+                            <li><i class="far fa-calendar"></i>Discovery window: 16–20 Jan</li>
+                            <li><i class="far fa-folder"></i>Brief: Digital onboarding overhaul</li>
+                            <li><i class="far fa-user"></i>Stakeholders: Product, Growth, Compliance</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-sm btn-block">Send invites</a>
+                    </div>
+
+                    <div class="support-card">
+                        <h5 class="mb-3">Quick comparison</h5>
+                        <table class="compare-table">
+                            <thead>
+                                <tr>
+                                    <th>Criteria</th>
+                                    <th>PixelForge</th>
+                                    <th>Northwind</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Match score</td>
+                                    <td><strong>92%</strong></td>
+                                    <td>88%</td>
+                                </tr>
+                                <tr>
+                                    <td>Avg. kickoff</td>
+                                    <td>7 days</td>
+                                    <td>14 days</td>
+                                </tr>
+                                <tr>
+                                    <td>Rate model</td>
+                                    <td>Fixed project</td>
+                                    <td>Monthly retainer</td>
+                                </tr>
+                                <tr>
+                                    <td>Recent NPS</td>
+                                    <td>9.4</td>
+                                    <td>9.1</td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="row border-top mx-xl-5 py-4" style="border-color: rgba(256, 256, 256, .1) !important;">
-            <div class="col-md-6 px-xl-0">
-                <p class="mb-md-0 text-center text-md-left text-secondary">
-                    &copy; <a class="text-primary" href="#">Domain</a>. All Rights Reserved. Designed
-                    by
-                    <a class="text-primary" href="https://htmlcodex.com">HTML Codex</a>
-                    <br>Distributed By: <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
-                </p>
-            </div>
-            <div class="col-md-6 px-xl-0 text-center text-md-right">
-                <img class="img-fluid" src="img/payments.png" alt="">
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner py-5">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2 class="text-white mb-3">Need help facilitating interviews?</h2>
+                    <p class="text-light mb-0">Partner success can moderate joint working sessions, share scorecards, and align on decision criteria.</p>
+                </div>
+                <div class="col-lg-4 text-lg-right mt-4 mt-lg-0">
+                    <a href="contact.html" class="btn btn-light btn-lg mr-2">Talk to success</a>
+                    <a href="checkout.html" class="btn btn-outline-light btn-lg">Advance to proposal</a>
+                </div>
             </div>
         </div>
-    </div>
-    <!-- Footer End -->
+    </section>
 
+    <!-- Footer -->
+    <footer class="container-fluid bg-dark text-secondary pt-5 footer">
+        <div class="container pt-4 pb-5">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-5">
+                    <a href="index.html" class="brand d-inline-flex align-items-center text-decoration-none mb-3">
+                        <span class="brand-mark">Hela</span>
+                        <span class="brand-name">Smart</span>
+                    </a>
+                    <p class="text-secondary">HelaSmart is the trusted marketplace and operating system connecting African agencies with global organisations for high-velocity delivery.</p>
+                    <div class="d-flex">
+                        <a class="btn btn-primary btn-square mr-2" href="#"><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-primary btn-square mr-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a class="btn btn-primary btn-square" href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-5">
+                    <h5 class="text-secondary text-uppercase mb-4">Marketplace</h5>
+                    <div class="d-flex flex-column">
+                        <a class="text-secondary mb-2" href="shop.html"><i class="fa fa-angle-right mr-2"></i>Explore gigs</a>
+                        <a class="text-secondary mb-2" href="detail.html"><i class="fa fa-angle-right mr-2"></i>Agency directory</a>
+                        <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Pricing</a>
+                        <a class="text-secondary" href="#"><i class="fa fa-angle-right mr-2"></i>Resources</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <h5 class="text-secondary text-uppercase mb-4">For agencies</h5>
+                    <div class="d-flex flex-column">
+                        <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Apply to join</a>
+                        <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Partner playbook</a>
+                        <a class="text-secondary mb-2" href="#"><i class="fa fa-angle-right mr-2"></i>Compliance checklist</a>
+                        <a class="text-secondary" href="#"><i class="fa fa-angle-right mr-2"></i>Partner community</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <h5 class="text-secondary text-uppercase mb-4">Stay in the loop</h5>
+                    <p>Insights on building with African talent and scaling distributed delivery.</p>
+                    <form>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Email address">
+                            <div class="input-group-append">
+                                <button class="btn btn-primary" type="button">Subscribe</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row border-top pt-4" style="border-color: rgba(255,255,255,0.08) !important;">
+                <div class="col-md-6 text-center text-md-left">
+                    <p class="mb-md-0 mb-3">&copy; <span class="text-primary">HelaSmart</span> 2025. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-right">
+                    <a href="#" class="text-secondary mr-3">Privacy</a>
+                    <a href="#" class="text-secondary">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
 
     <!-- Back to Top -->
     <a href="#" class="btn btn-primary back-to-top"><i class="fa fa-angle-double-up"></i></a>
-
 
     <!-- JavaScript Libraries -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
